@@ -1,0 +1,53 @@
+{
+    "Default": {
+        "pattern": ".*",
+        "duration_days": 14,
+        "attendees": []
+    },
+    "Drywall": {
+        "pattern": ".*drywall.*",
+        "duration_days": 7,
+        "attendees": ["attendee1@example.com"],
+        "synchronize_group": "Drywall",
+        "subcontractor_reminder": 7
+    },
+    "Taping": {
+        "pattern": ".*taping.*",
+        "duration_days": 5,
+        "attendees": ["attendee3@example.com"],
+        "synchronize_group": "Taping"
+    },
+    "Paint": {
+        "pattern": ".*paint.*",
+        "duration_days": 7,
+        "attendees": ["attendee2@example.com"],
+        "material_reminder": 20
+    },
+    "Roofing": {
+        "pattern": ".*roofing.*",
+        "duration_days": 14,
+        "material_reminder": 20
+    },
+    "Tile": {
+        "pattern": ".*tile.*",
+        "duration_days": 10,
+        "material_reminder": 20,
+        "subcontractor_reminder": 7
+    },
+    "Victoria": {
+        "pattern": ".*victoria.*",
+        "duration_days": 22
+    },
+    "Oak Bay": {
+        "pattern": ".*oak bay.*",
+        "duration_days": 35
+    },
+    "Saanich": {
+        "pattern": ".*saanich.*",
+        "duration_days": 19
+    },
+    "Esquimalt": {
+        "pattern": ".*esquimalt.*",
+        "duration_days": 7
+    }
+}

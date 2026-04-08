@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Home
+{% endblock %}
+
+{% block main %}
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <H1 class="mb-3" class="form-label">Upload PDF File</H1>
+            <input type="file" name="file" id="file" class="form-control"/>
+        </div>
+        <div class="mb-3">
+            <label for="startDate" class="form-label">Project Start Date:</label>
+            <input id="startDate" name="startDate" type="date" class="form-control"/>
+        </div>
+        <div>
+            <label for="region" class="form-label">Municipality:</label>
+            <select class="form-select" id="region" name="region">
+                <option value="" disabled selected>Please choose a region</option>
+                <option value="1">Victoria</option>
+                <option value="2">Oak Bay</option>
+                <option value="3">Saanich</option>
+                <Option value="4">Esquimalt</Option>
+            </select>
+        </div>
+        <input type="submit" value="Upload" class="btn btn-primary mt-3"/>
+    </form>
+    
+{% endblock %}

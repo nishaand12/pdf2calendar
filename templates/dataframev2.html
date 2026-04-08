@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Dataframe Display
+{% endblock %}
+
+{% block main %}
+    <div class="table-responsive">
+        {{ table_html | safe }}
+    </div>
+{% endblock %}

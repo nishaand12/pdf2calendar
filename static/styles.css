@@ -1,0 +1,31 @@
+/* styles.css */
+
+/* Ensure html and body take full height */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body as flex container */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: 56px; /* Adjust based on navbar height */
+}
+
+/* Footer Styles */
+footer {
+    color: #7bb3eb; /* Light gray color */
+}
+
+footer a {
+    color: #7bb3eb; /* Ensure links are visible */
+    text-decoration: none; /* Optional: Remove underline */
+}
+
+footer a:hover {
+    color: #2e659b; /* Slightly darker on hover */
+    text-decoration: underline; /* Optional: Add underline on hover */
+}
